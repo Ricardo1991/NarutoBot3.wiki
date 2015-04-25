@@ -1,0 +1,74 @@
+Here is a list of the commands a user can request to the bot.
+
+# !anime <args>
+
+This one will search MyAnimeList.net for the anime present in the args.
+To search for user profiles instead, add -u (for example, !anime -u Ricardo1991)
+
+# !help
+
+Bot Help
+
+# !rules
+
+Bot/Channel rules. Prints the text defined in the bot
+
+# !roll
+
+Generate a number from 1 to 100
+
+# !greetme [args]
+
+Define a greeting the bot will say on channel when you join. If no args are present, it will toggle your greeting on/off
+
+# !greetmenow
+
+Greets you right now. Good to test if !greetme was set up properly
+
+# !toF <args>
+
+Convert temperature in Celsius to Fahrenheit
+
+# !toC <args>
+
+Convert temperature in Fahrenheit to Celsius
+
+# !time <args>
+
+Show time in specific timezone. Available arguments are IST, MSK, FET, EET, CET, WER, GMT, BRT, ART, AST, VET, EST, CST, MST, PST, AKDT
+
+# !wiki <args>
+
+Links to a wiki search with the selected arguments
+
+# !youtube <args>
+
+Searches youtube for a specific video. Only show the top result
+
+# !poke
+
+Pokes a random user in the chatroom
+
+# !trivia
+
+Display a random trivia
+
+# !nick <args>
+
+Generate a random Nick. Arguments can be
+* sl - switch random letters with numbers
+* rn - add random numbers to the end
+* ru - add some random uppercase
+* iq - add a "ique" suffix to the nick
+* random - add some of the above modifications at random
+
+# !kill [args]
+
+Print a random string "killing" the argument. If no argument is present, kills a random user
+
+# !lastkill
+
+Shows info about the last kill used by the bot
+
+
+
