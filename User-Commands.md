@@ -71,3 +71,13 @@ Print a random string "killing" the argument. If no argument is present, kills a
 ## !**lastkill**
 
 Shows info about the last kill used by the bot
+
+## !quote <args>
+
+Adds or shows a quote
+
+Arguments can be
+
+* *add [text]* - adds text to the quote list
+* #*[number]* - prints quote with that number
+* *nothing* - prints a random quote
