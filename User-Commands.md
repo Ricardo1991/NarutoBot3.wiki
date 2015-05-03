@@ -78,6 +78,6 @@ Adds or shows a quote
 
 Arguments can be
 
-* *add [text]* - adds text to the quote list
+* add *[text]* - adds text to the quote list
 * #*[number]* - prints quote with that number
-* *nothing* - prints a random quote
+* *[nothing]* - prints a random quote
