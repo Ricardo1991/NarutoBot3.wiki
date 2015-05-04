@@ -81,3 +81,7 @@ Arguments can be
 * add *[text]* - adds text to the quote list
 * #*[number]* - prints quote with that number
 * *[nothing]* - prints a random quote
+
+## !choose <arg1 arg2>
+
+Picks one of the arguments at random. Arguments are separated by space bars
