@@ -82,15 +82,15 @@ Arguments can be
 * #*[number]* - prints quote with that number
 * *[nothing]* - prints a random quote
 
-## !choose <arg1 arg2 ....>
+## !choose [arg1 arg2 ....]
 
 Picks one of the arguments at random. Arguments are separated by space bars
 
-## !shuffle <arg1 arg2...>
+## !shuffle [arg1 arg2 ....]
 
 Reorders each argument at random
 
-## !funk <arg_link>
+## !funk [link]
 
 If no link is provided, one random link to a song is printed.
 If a link is provided, that link is added to the song list
