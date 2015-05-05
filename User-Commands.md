@@ -90,7 +90,7 @@ Picks one of the arguments at random. Arguments are separated by space bars
 
 Reorders each argument at random
 
-## !funk <link>
+## !funk <arg_link>
 
 If no link is provided, one random link to a song is printed.
 If a link is provided, that link is added to the song list
