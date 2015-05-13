@@ -72,7 +72,7 @@ Print a random string "killing" the argument. If no argument is present, kills a
 
 Shows info about the last kill used by the bot
 
-## !quote *[args]*
+## !quote *[args]*    (!q)
 
 Adds or shows a quote
 
@@ -82,15 +82,19 @@ Arguments can be
 * #*[number]* - prints quote with that number
 * *[nothing]* - prints a random quote
 
-## !choose *[arg1 arg2 ....]*
+## !choose *[arg1 arg2 ....]*   (!c)
 
 Picks one of the arguments at random. Arguments are separated by space bars
 
-## !shuffle *[arg1 arg2 ....]*
+## !shuffle *[arg1 arg2 ....]*   (!s)
 
 Reorders each argument at random
 
-## !funk *[link]*
+## !funk *[link]*  (!f)
 
 If no link is provided, one random link to a song is printed.
 If a link is provided, that link is added to the song list
+
+## !giphy *[query]*  (!g)
+
+Gives a random Gif result, using the giphy search engine
