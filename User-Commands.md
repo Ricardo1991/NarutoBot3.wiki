@@ -84,7 +84,7 @@ Arguments can be
 
 ## !choose *[arg1 arg2 ....]*   (!c)
 
-Picks one of the arguments at random. Arguments are separated by space bars
+Picks one of the arguments at random. Arguments are separated by space bars or by commas
 
 ## !shuffle *[arg1 arg2 ....]*   (!s)
 
@@ -98,3 +98,7 @@ If a link is provided, that link is added to the song list
 ## !giphy *[query]*  (!g)
 
 Gives a random Gif result, using the giphy search engine
+
+## !mirror
+
+Toogles mirror mode on/off. Mirror mode makes your commands sent as private messages to the bot to be answered on the bot's main Channel 
