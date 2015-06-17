@@ -103,3 +103,7 @@ Gives a random Gif result, using the giphy search engine
 ## !mirror
 
 Toogles mirror mode on/off. Mirror mode makes your commands sent as private messages to the bot to be answered on the bot's main Channel 
+
+## !tell *[destiny]* *[message]*
+
+Sends a message to a user when he joins the bot channel. That message will appear every time the user joins until he discards it with !acknowledge 
