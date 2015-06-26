@@ -18,6 +18,14 @@ Ads the user to the bot operator list
 
 Removes the user to the bot operator list
 
+## !**mute** *[nick]*
+
+Ads the user to the bot ignore list
+
+## !**unmute** *[nick]*
+
+Removes the user to the bot ignore list
+
 ## !**oplist**
 
 Prints the bot operator list
