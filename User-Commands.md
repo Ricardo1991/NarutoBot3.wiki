@@ -96,9 +96,10 @@ Reorders each argument at random
 If no link is provided, one random link to a song is printed.
 If a link is provided, that link is added to the song list
 
-## !(g)iphy *[query]*
+## ~~!(g)iphy *[query]*~~
 
-Gives a random Gif result, using the giphy search engine
+Gives a random Gif result, using the giphy search engine    
+Removed as of 2016/12/19
 
 ## !mirror
 
