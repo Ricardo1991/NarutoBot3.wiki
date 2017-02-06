@@ -116,3 +116,7 @@ Tells the user when was the last time the "nick" user did something on the chann
 # !filmot *[arg]*
 
 Shows a imgur link in filmot format. If no arg is present, it converts the previous imgur link seen on chat.
+
+# !addcmd *[name]* *[format]*
+
+Adds a custom command to be used as ![name]. Allows the use of <target>, <user>, <random> on format.
